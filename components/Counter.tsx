@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { useTheme } from '../app/components/ThemeProvider';
+import { useTheme } from './ThemeProvider';
 
 export function Counter() {
   const [count, setCount] = useState(0);
