@@ -1,0 +1,20 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjkxNTIsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMmVmNzkwRGQ3OTkzQTM1ZkQ4NDdDMDUzRURkQUU5NDBEMDU1NTk2In0",
+    "payload": "eyJkb21haW4iOiJhcHAuZXhhbXBsZS5jb20ifQ",
+    "signature": "MHgxMGQwZGU4ZGYwZDUwZTdmMGIxN2YxMTU2NDI1MjRmZTY0MTUyZGU4ZGU1MWU0MThiYjU4ZjVmZmQxYjRjNDBiNGVlZTRhNDcwNmVmNjhlMzQ0ZGQ5MDBkYmQyMmNlMmVlZGY5ZGQ0N2JlNWRmNzMwYzUxNjE4OWVjZDJjY2Y0MDFj"
+  },
+  "frame": {
+    "version": "1",
+    "name": "Counter Mini App",
+    "homeUrl": "https://counter-mini-app.vercel.app",
+    "iconUrl": "https://counter-mini-app.vercel.app/icon.png",
+    "splashImageUrl": "https://counter-mini-app.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "subtitle": "Simple counter with CELO theme",
+    "description": "A simple counter app demonstrating Base MiniKit integration with CELO theming.",
+    "primaryCategory": "utility",
+    "tags": ["counter", "utility", "miniapp", "celo"],
+    "tagline": "Count with style"
+  }
+}
